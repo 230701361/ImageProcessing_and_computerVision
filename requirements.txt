@@ -1,0 +1,9 @@
+streamlit
+icrawler
+opencv-python-headless
+numpy
+scikit-image
+scikit-learn
+matplotlib
+seaborn
+notebook
